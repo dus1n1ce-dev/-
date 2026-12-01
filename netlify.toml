@@ -1,0 +1,25 @@
+[build]
+  publish = "."
+
+[build.environment]
+  TZ = "Europe/Moscow"
+
+[[headers]]
+  for = "/nihon.css"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/nihonjin.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/games.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/known.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
